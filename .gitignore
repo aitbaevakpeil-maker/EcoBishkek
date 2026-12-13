@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.env
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+.vscode/
+.idea/
+check_data.py
+data/raw/
